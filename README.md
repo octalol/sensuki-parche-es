@@ -41,4 +41,3 @@ El parche modifica tres archivos de recursos. Las partidas se guardan aparte y e
 
 - Si Windows dice que `python` no se reconoce, instala Python 3 y comprueba `python --version` en una consola nueva.
 - Si el instalador indica que la versión es distinta, revisa **Releases** para buscar un parche compatible con tu versión del juego.
-- Para reportar un problema, incluye la versión del juego, la versión del parche y el mensaje de error o la pantalla donde ocurrió.
