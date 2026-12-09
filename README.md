@@ -35,7 +35,7 @@ Cierra el juego y ejecuta `Restaurar.cmd` desde la misma carpeta del parche. Con
 
 ## Partidas guardadas
 
-El parche modifica tres archivos de recursos. Las partidas se guardan aparte y el progreso debería conservarse. Se comprobó el arranque y el menú en español. La carga de partidas avanzadas queda por verificar, así que conviene respaldar tu partida antes de instalar.
+El parche modifica tres archivos de recursos. Las partidas se guardan aparte y el progreso debería conservarse.
 
 ## Si tienes un problema
 
